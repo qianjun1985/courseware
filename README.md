@@ -74,8 +74,8 @@ A zero-install, single-file HTML courseware studio for English intensive reading
 
 ### 方式一：下载成品（推荐给教师）
 1. 从本仓库的 **Releases** 页面下载 ZIP 压缩包（或直接下载 HTML 文件）：
-   - `精读课互动课件模板_教师自定义工具.html`：自定义编辑器入口，内置 Blue Envelope 双课次示例和完整单元示范工程，适合从零备自己的课。
-   - `Unit3_A_Dill_Pickle_互动精读课件.html`：完整示例课件（Katherine Mansfield《A Dill Pickle》12 次课精读单元），可直接体验授课效果或在其基础上修改。
+   - `精读课互动课件模板_教师自定义工具.html（即courseware_studio.html）`：自定义编辑器入口，内置 Blue Envelope 双课次示例和完整单元示范工程，适合从零备自己的课。
+   - `Unit3_A_Dill_Pickle_互动精读课件.html（即Model_Unit3_A_Dill_Pickle.html）`：完整示例课件（Katherine Mansfield《A Dill Pickle》12 次课精读单元），可直接体验授课效果或在其基础上修改。
 2. 使用桌面版 **Microsoft Edge** 或 **Google Chrome** 双击打开。
 3. 点击右上角 **「自定义编辑器」**：
    - 直接修改现有示例；或
