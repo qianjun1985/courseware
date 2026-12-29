@@ -35,7 +35,7 @@ A zero-install, single-file HTML courseware studio for English intensive reading
 - **灵活复用**：支持导出 / 导入工程 JSON；也支持只导入其他老师的课文或试卷内容，不覆盖整份工程。内置两套示范工程（完整精读单元示范 + 轻量双课次示例），可在编辑器内一键切换学习。
 
 ### 2. 课文导入与段落级批注
-<img width="1920" height="984" alt="image" src="https://github.com/user-attachments/assets/01538914-bc5d-4652-8ab1-1fb0b0713b8d" />
+<img width="1920" height="984" alt="image" src="https://github.com/user-attachments/assets/9e4c19ea-aeb5-4f86-b77a-529d4df894ba" />
 
 - **多格式课文提取**：支持导入 **PDF（基于 pdf.js 本地解析文字层）、Word `.docx`、EPUB 电子书、TXT / Markdown**，也可直接粘贴文本，按规则自动分段并生成课次。
 - **批注与定位联动**：支持句内高亮批注（词句定位）与段落级标签批注；修改段号或一键重排段号时，自动同步批注、词汇出处和长难句定位。
